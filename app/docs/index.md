@@ -9,6 +9,8 @@ title: 'Home'
 
 | Release Date | Name | Type | Release Notes |
 |:---:|:---:|:---:|:---:|
+| December 7, 2026 | OpCon 26.0.6 | On-Prem | [Release Notes](https://help.smatechnologies.com/opcon/core/v26.0/release-notes#opcon-2606) |
+| December 7, 2026 | OpCon 25.0.8 | On-Prem | [Release Notes](https://help.smatechnologies.com/opcon/core/v25.0/release-notes#opcon-2508) |
 | December 6, 2026 | Webservices Connector 26.3 | Connector | [Release Notes](https://help.smatechnologies.com/opcon/connectors/webservices/release-notes) |
 | December 6, 2026 | Episys (RSJ) Connector 26.00.00 | Connector | [Release Notes](https://help.smatechnologies.com/opcon/connectors/episys/release-notes) |
 | December 4, 2026 | JBoss Connector 26.2.1 | Connector | [Release Notes](https://help.smatechnologies.com/opcon/connectors/jboss/release-notes) |
