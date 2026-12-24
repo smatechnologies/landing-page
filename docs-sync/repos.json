@@ -33,6 +33,7 @@
     { "id": "cegid-cbr-connector-docs", "repo": "smatechnologies/cegid-cbr-connector-docs", "route": "opcon/connectors/cegid-cbr" },
     { "id": "cegid-orli-connector-docs", "repo": "smatechnologies/cegid-orli-connector-docs", "route": "opcon/connectors/cegid-orli" },
     { "id": "commvault-connector-docs", "repo": "smatechnologies/commvault-connector-docs", "route": "opcon/connectors/commvault" },
+    { "id": "continuoustask-controller-docs", "repo": "smatechnologies/continuoustask-controller-docs", "route": "opcon/connectors/continuoustask-controller" },
     { "id": "corelation-connector-docs", "repo": "smatechnologies/corelation-connector-docs", "route": "opcon/connectors/corelation" },
     { "id": "episys-connector-docs", "repo": "smatechnologies/episys-connector-docs", "route": "opcon/connectors/episys" },
     { "id": "fics-connector-docs", "repo": "smatechnologies/fics-connector-docs", "route": "opcon/connectors/fics" },

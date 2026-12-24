@@ -9,7 +9,8 @@ const VersionsArchived = require("./opcon-docs_versionsArchived.json");
 const MDX_SOURCE_REPOS = new Set([
   'acs-fiservccm-docs', 'acs-fiservdna-docs', 'acs-kubernetes-docs', 'asyscoamt-acs-docs',
   'awsec2-connector-docs', 'azurevm-connector-docs', 'cegid-cbr-connector-docs',
-  'cegid-orli-connector-docs', 'commvault-connector-docs', 'corelation-connector-docs',
+  'cegid-orli-connector-docs', 'commvault-connector-docs',
+  'continuoustask-controller-docs', 'corelation-connector-docs',
   'dna-connector-docs', 'ease-acs-docs', 'easyvista-connector-docs', 'episys-connector-docs',
   'exigen-connector-docs', 'fics-connector-docs', 'informatica-onprem-acs-docs',
   'jaspersoft-connector-docs', 'java-agent-docs', 'jboss-connector-docs',
@@ -680,6 +681,18 @@ module.exports = {
         sidebarPath: require.resolve('../content/smatechnologies/commvault-connector-docs/sidebars.js'),
         editUrl:
             'https://github.com/smatechnologies/commvault-connector-docs/main/blob',
+
+      },
+    ],
+    [
+      '@docusaurus/plugin-content-docs',
+      {
+        id: 'continuoustask-controller-docs',
+        path: '../content/smatechnologies/continuoustask-controller-docs/docs',
+        routeBasePath: 'opcon/connectors/continuoustask-controller',
+        sidebarPath: require.resolve('../content/smatechnologies/continuoustask-controller-docs/sidebars.js'),
+        editUrl:
+            'https://github.com/smatechnologies/continuoustask-controller-docs/blob/main/',
 
       },
     ],

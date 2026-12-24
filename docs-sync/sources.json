@@ -263,6 +263,14 @@
       "content": "docs=5d153e000b51ad4369199c7c30879f167e438dbc static=ccde71312b0d461a356f3559abd1c4b2157bdbbe sidebars.js=eee6f883f21b242cb0440fa1dc235de5252c3841",
       "format": "mdx"
     },
+    "continuoustask-controller-docs": {
+      "repo": "smatechnologies/continuoustask-controller-docs",
+      "ref": "origin/main",
+      "commit": "1b0a89beb80497848d03bfa709373bf75ba1da45",
+      "committed": "2026-12-24T10:41:09+01:00",
+      "content": "docs=3ee4c0f541e7e947cdefcac242641dcef8e46e6a static=7cbc5ba765aecdab65c61423b56b057507d5cb50 sidebars.js=2edbfb40ae9677d6dbfb57d95d84a485bc7b450b",
+      "format": "mdx"
+    },
     "corelation-connector-docs": {
       "repo": "smatechnologies/corelation-connector-docs",
       "ref": "origin/main",
