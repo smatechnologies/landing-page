@@ -4,9 +4,9 @@
     "opcon-docs": {
       "repo": "smatechnologies/opcon-docs",
       "ref": "origin/main",
-      "commit": "088a35395aa7bea5bf219a4aeab46f094e8e2be0",
-      "committed": "2026-12-15T08:48:28-06:00",
-      "content": "docs=240932d3b09944dbf5201d79fc10d583f80f60c4 static=9e4b324daf01123b5ecbf985e029cf2e8506c995 sidebars.js=479707b9aa504e045be6339ab3700169db1bbacb versioned_docs=b6f308395f43697f77597a724e1a0a1ae5cd563d versioned_sidebars=e5a86b51279f423bb30ce8d4510b0410bffd55fe versions.json=5bb990649b080cd79a8966464ee7c8bae4e2b85c",
+      "commit": "16778d465bbfb4032dc1d6c3a5e618eb359e1c3f",
+      "committed": "2026-12-23T15:50:52-06:00",
+      "content": "docs=92698ac4a8750c87985e2bac16d0ab4bbef26914 static=9e4b324daf01123b5ecbf985e029cf2e8506c995 sidebars.js=479707b9aa504e045be6339ab3700169db1bbacb versioned_docs=6b80ae7c4bb1efbb873dfe650fd7b539f83e69bc versioned_sidebars=e5a86b51279f423bb30ce8d4510b0410bffd55fe versions.json=5bb990649b080cd79a8966464ee7c8bae4e2b85c",
       "format": "md",
       "versions": [
         "26.0",
@@ -282,9 +282,9 @@
     "fics-connector-docs": {
       "repo": "smatechnologies/fics-connector-docs",
       "ref": "origin/main",
-      "commit": "f0f6f802bbd41728a9dad47eb68cebc7e702427c",
-      "committed": "2026-12-15T07:55:53-06:00",
-      "content": "docs=0ff49bd572535e0b13d6f1eb9fbf443b16c6a2b3 static=8fad4de7d0da5cc436555eed70fc1d0b0ce9fa03 sidebars.js=99194cba62e7d65b6a4ba2c6af20b50f440c9e2a",
+      "commit": "937af803312ab3c6321e17916405fea69a730ed2",
+      "committed": "2026-12-21T07:43:29-06:00",
+      "content": "docs=1270d6bbe042728f9feb1d3560cf33ed5c5cd102 static=8fad4de7d0da5cc436555eed70fc1d0b0ce9fa03 sidebars.js=99194cba62e7d65b6a4ba2c6af20b50f440c9e2a",
       "format": "mdx"
     },
     "dna-connector-docs": {
