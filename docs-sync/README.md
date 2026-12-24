@@ -1,6 +1,6 @@
 # docs-sync: the docs repos, mirrored into this site
 
-help.smatechnologies.com is built from 56 docs repos (OpCon, the agents, the connectors, Deploy,
+help.smatechnologies.com is built from 57 docs repos (OpCon, the agents, the connectors, Deploy,
 the trainings and the rest). `content/` holds a verbatim copy of each one, committed here, and
 `docs-sync/sources.json` pins the exact commit each copy came from. This is the same mechanism
 continuous-knowledge uses for its `opcon-integrations/` folder.

@@ -52,6 +52,7 @@ We support the current version and the previous version (for up to one year afte
 - [CEGID CBR](/opcon/connectors/cegid-cbr)
 - [CEGID ORLI](/opcon/connectors/cegid-orli)
 - [COMMVAULT](/opcon/connectors/commvault)
+- [CONTINUOUS TASK CONTROLLER](/opcon/connectors/continuoustask-controller)
 - [CORELATION](/opcon/connectors/corelation)
 - [EASYVISTA](/opcon/connectors/easyvista)
 - [EPISYS (RSJ)](/opcon/connectors/episys)
